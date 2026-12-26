@@ -7,12 +7,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/requirements"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/testrepo"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/requirements"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/testrepo"
 )
 
 const shopChange = "product:flows/shop@quarter"

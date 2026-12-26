@@ -9,10 +9,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/editor"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/requirements"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/validate"
+	"github.com/ndavrs/DerivationSheets/internal/editor"
+	"github.com/ndavrs/DerivationSheets/internal/requirements"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/validate"
 )
 
 // reqState is the PM's change that serve --flow opened, for the editor's

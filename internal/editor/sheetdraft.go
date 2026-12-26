@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // SheetDraft is what the browser sends for a sheet: whole rows that

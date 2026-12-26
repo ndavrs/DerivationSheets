@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/iface"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/iface"
 )
 
 func TestSegmentsOfShop(t *testing.T) {

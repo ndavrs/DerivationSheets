@@ -12,12 +12,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/agree"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/brand"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flowrender"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/iface"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/agree"
+	"github.com/ndavrs/DerivationSheets/internal/brand"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/flowrender"
+	"github.com/ndavrs/DerivationSheets/internal/iface"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // isFlow reports whether a folder holds a flow.toml.

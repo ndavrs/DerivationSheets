@@ -19,12 +19,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/brand"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/iface"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/render"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/brand"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/iface"
+	"github.com/ndavrs/DerivationSheets/internal/render"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 //go:embed flow.html.tmpl

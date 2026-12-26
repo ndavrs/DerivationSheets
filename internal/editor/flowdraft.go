@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // BoundaryData is an interface reference and the rows its fields carry.

@@ -13,8 +13,8 @@ import (
 
 	"github.com/pelletier/go-toml/v2"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/brand"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/brand"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // File is the content of cases.toml.

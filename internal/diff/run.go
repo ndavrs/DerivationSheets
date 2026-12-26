@@ -8,11 +8,11 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/impact"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/impact"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/store"
 )
 
 // Options say what to compare.

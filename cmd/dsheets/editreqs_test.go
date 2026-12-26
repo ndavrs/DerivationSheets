@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/editor"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/testrepo"
+	"github.com/ndavrs/DerivationSheets/internal/editor"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/testrepo"
 )
 
 const shopRef = "product:flows/shop@quarter"

@@ -8,12 +8,12 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/analysis"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/iface"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/validate"
+	"github.com/ndavrs/DerivationSheets/internal/analysis"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/iface"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/validate"
 )
 
 // Boundary roles.

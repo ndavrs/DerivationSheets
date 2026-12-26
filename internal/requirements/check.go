@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // fetcher is what Check needs from *sources.Fetcher: the owner's dsheets

@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 func page(t *testing.T, check bool) string {

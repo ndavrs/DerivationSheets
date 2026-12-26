@@ -7,7 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // Pair is one entry of an inline table, kept in written order. In JSON it

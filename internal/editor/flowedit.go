@@ -8,10 +8,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // FlowProblem is an error or warning from analysing the draft flow, marked

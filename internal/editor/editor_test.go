@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/store"
 )
 
 const sheetPath = "specs/order-checkout/sheet.toml"

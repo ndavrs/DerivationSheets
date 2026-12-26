@@ -7,8 +7,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
 )
 
 // Mode says what each team is fed.

@@ -212,7 +212,7 @@ jobs:
       - uses: actions/setup-go@v6
         with:
           go-version: stable
-      - run: go install github.com/NandavardhanRadhakrishnan/DerivationSheets/cmd/dsheets@latest
+      - run: go install github.com/ndavrs/DerivationSheets/cmd/dsheets@latest
       - run: git config --global url."https://x-access-token:${{ secrets.DSHEETS_READ_TOKEN }}@github.com/".insteadOf "https://github.com/"
       - uses: actions/cache@v4
         with:
@@ -246,7 +246,7 @@ jobs:
       - uses: actions/setup-go@v6
         with:
           go-version: stable
-      - run: go install github.com/NandavardhanRadhakrishnan/DerivationSheets/cmd/dsheets@latest
+      - run: go install github.com/ndavrs/DerivationSheets/cmd/dsheets@latest
       - run: git config --global url."https://x-access-token:${{ secrets.DSHEETS_READ_TOKEN }}@github.com/".insteadOf "https://github.com/"
       - run: for f in sheets/flows/*/; do dsheets slice "$f" --strict; done
 ```

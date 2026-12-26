@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // ApplyOptions say where Apply works and what it names.

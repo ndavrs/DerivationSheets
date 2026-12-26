@@ -9,8 +9,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // Piece is one team's part of a sliced flow: from the boundary it

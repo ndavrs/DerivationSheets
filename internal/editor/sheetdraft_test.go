@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 const orderCheckout = "../../specs/order-checkout/sheet.toml"

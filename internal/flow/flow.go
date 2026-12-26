@@ -21,9 +21,9 @@ import (
 
 	"github.com/pelletier/go-toml/v2"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/validate"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/schema"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/validate"
+	"github.com/ndavrs/DerivationSheets/schema"
 )
 
 // FileName is the flow file inside a flow folder.

@@ -7,7 +7,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/impact"
+	"github.com/ndavrs/DerivationSheets/internal/impact"
 )
 
 // errIncomplete marks an impact check that found nothing new but could not

@@ -3,8 +3,8 @@ package agree
 import (
 	"fmt"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // RegistryTeams serves the team flows of every repository the registry

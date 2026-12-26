@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/editor"
+	"github.com/ndavrs/DerivationSheets/internal/editor"
 )
 
 // flowRepo is a git repository holding the checkout-to-payment flow, the

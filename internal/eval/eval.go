@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/expr"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/graph"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/expr"
+	"github.com/ndavrs/DerivationSheets/internal/graph"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // MissingInputCode is the reject code for a missing required input.

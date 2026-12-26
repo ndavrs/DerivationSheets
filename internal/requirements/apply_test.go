@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 const paymentFile = "interfaces/payments/payment-request.toml"

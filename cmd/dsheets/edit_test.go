@@ -13,8 +13,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/editor"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/editor"
+	"github.com/ndavrs/DerivationSheets/internal/store"
 )
 
 func copyTree(t *testing.T, from, to string) {

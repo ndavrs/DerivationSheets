@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/testrepo"
+	"github.com/ndavrs/DerivationSheets/internal/testrepo"
 )
 
 func read(t *testing.T, path string) string {

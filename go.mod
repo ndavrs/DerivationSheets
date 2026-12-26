@@ -1,4 +1,4 @@
-module github.com/NandavardhanRadhakrishnan/DerivationSheets
+module github.com/ndavrs/DerivationSheets
 
 go 1.27
 

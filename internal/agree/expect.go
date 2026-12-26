@@ -1,9 +1,9 @@
 package agree
 
 import (
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
 )
 
 // pmCase is one of the PM's generated cases, evaluated on the PM's sheet.

@@ -4,9 +4,9 @@ import (
 	"path/filepath"
 	"sort"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/expr"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/graph"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/expr"
+	"github.com/ndavrs/DerivationSheets/internal/graph"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // Refs is what the panel needs to know about a draft's references.

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 func git(t *testing.T, dir string, args ...string) string {

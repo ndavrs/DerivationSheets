@@ -6,7 +6,7 @@
 
 **Architecture:** A revision-aware git reader in `internal/store` supplies file contents at any revision. A new pure package `internal/diff` decodes the two TOML sides into generic maps and compares them (sheets by row `id`, nested parts by exact path; flows by stage, boundary and "who computes row X"), producing a structured `Report`. `cmd/dsheets/diffcmd.go` renders it as markdown or JSON. The structured `Report` is what T-6 will build on.
 
-**Tech Stack:** Go (module `github.com/NandavardhanRadhakrishnan/DerivationSheets`), `github.com/pelletier/go-toml/v2`, `git` on PATH, existing `internal/flow` and `internal/iface` parsers.
+**Tech Stack:** Go (module `github.com/ndavrs/DerivationSheets`), `github.com/pelletier/go-toml/v2`, `git` on PATH, existing `internal/flow` and `internal/iface` parsers.
 
 **Spec:** `docs/superpowers/specs/2026-11-11-row-level-diff-design.md`
 

@@ -3,7 +3,7 @@ package editor
 import (
 	"path/filepath"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // LookupFile is design-time data a lookup reads from a file: its

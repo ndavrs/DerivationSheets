@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 var fixtureDir = filepath.Join("..", "..", "specs", "order-checkout")

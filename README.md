@@ -18,7 +18,7 @@ The working name lives in `internal/brand/brand.go`; the CLI is `dsheets`.
 Requires Go 1.27 or later.
 
 ```sh
-go install github.com/NandavardhanRadhakrishnan/DerivationSheets/cmd/dsheets@latest
+go install github.com/ndavrs/DerivationSheets/cmd/dsheets@latest
 ```
 
 or, from a checkout:

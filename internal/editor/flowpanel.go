@@ -4,8 +4,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // FlowPanel is what the flow page's panel shows, from a sliced flow: each

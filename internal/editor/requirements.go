@@ -6,10 +6,10 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/requirements"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/requirements"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // ReqView is what the Requirements panel shows.

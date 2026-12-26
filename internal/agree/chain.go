@@ -5,9 +5,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // none stands for "no reject" in a reject check.

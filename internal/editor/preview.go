@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // DraftEngine builds an engine for the sheet a draft describes, without

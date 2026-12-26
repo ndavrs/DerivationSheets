@@ -7,8 +7,8 @@ import (
 	"math"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/analysis"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/analysis"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // maxCaseList is the most lookup entries shown inline as a case list.

@@ -5,8 +5,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/agree"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/agree"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
 )
 
 // applyCases decides Compute and Send items again on the PM's cases, run

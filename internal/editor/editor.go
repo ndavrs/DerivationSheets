@@ -10,13 +10,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/store"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/validate"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/store"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/validate"
 )
 
 // Editor checks and saves drafts. It reads and writes the files it edits

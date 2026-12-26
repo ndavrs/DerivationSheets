@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/requirements"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/requirements"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 func cmdRequirements(args []string, out, errw io.Writer) error {

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // ParseChangeRef splits alias:path@branch: the PM's repository by its registry

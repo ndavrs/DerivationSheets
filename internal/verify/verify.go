@@ -12,10 +12,10 @@ import (
 	"sort"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/evidence"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/evidence"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // Actual is what the system under test did for one case.

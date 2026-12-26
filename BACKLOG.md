@@ -24,7 +24,7 @@ a recommendation, not a commitment.
    with a shared "for each" label, as tax forms handle repeated
    dependents.
 4. ~~**Module path.**~~ Done 3 November 2026: the module is
-   `github.com/NandavardhanRadhakrishnan/DerivationSheets`, so `go install`
+   `github.com/ndavrs/DerivationSheets`, so `go install`
    works.
 5. ~~**CI.**~~ Done 3 November 2026: `.github/workflows/ci.yml` runs gofmt,
    vet, tests, `validate` on the specs and `slice` on the flows. The

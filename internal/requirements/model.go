@@ -8,7 +8,7 @@ import (
 	"encoding/hex"
 	"sort"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/agree"
+	"github.com/ndavrs/DerivationSheets/internal/agree"
 )
 
 // Kind says what sort of work a requirement is.

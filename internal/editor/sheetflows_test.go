@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
 )
 
 // inputDraft turns a derived row into an input row read from source,

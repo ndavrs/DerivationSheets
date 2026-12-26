@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/expr"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/expr"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
 )
 
 // RequestTimeSource is the source that resolves today().

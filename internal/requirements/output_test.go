@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/agree"
+	"github.com/ndavrs/DerivationSheets/internal/agree"
 )
 
 func shippingResult() *Result {

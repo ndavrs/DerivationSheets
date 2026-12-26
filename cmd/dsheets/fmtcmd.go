@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/tomledit"
+	"github.com/ndavrs/DerivationSheets/internal/tomledit"
 )
 
 // errNotFormatted marks `fmt --check` finding files that are not in

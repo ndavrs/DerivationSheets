@@ -15,16 +15,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/brand"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/cases"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/eval"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/evidence"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/render"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sheet"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/sources"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/validate"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/verify"
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/schema"
+	"github.com/ndavrs/DerivationSheets/internal/brand"
+	"github.com/ndavrs/DerivationSheets/internal/cases"
+	"github.com/ndavrs/DerivationSheets/internal/eval"
+	"github.com/ndavrs/DerivationSheets/internal/evidence"
+	"github.com/ndavrs/DerivationSheets/internal/render"
+	"github.com/ndavrs/DerivationSheets/internal/sheet"
+	"github.com/ndavrs/DerivationSheets/internal/sources"
+	"github.com/ndavrs/DerivationSheets/internal/validate"
+	"github.com/ndavrs/DerivationSheets/internal/verify"
+	"github.com/ndavrs/DerivationSheets/schema"
 )
 
 // errUsage marks a command-line mistake (exit code 2).

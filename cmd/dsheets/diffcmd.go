@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/diff"
+	"github.com/ndavrs/DerivationSheets/internal/diff"
 )
 
 func cmdDiff(args []string, out, errw io.Writer) error {

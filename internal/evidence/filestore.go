@@ -8,7 +8,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/brand"
+	"github.com/ndavrs/DerivationSheets/internal/brand"
 )
 
 // FileStore keeps one JSON file per run under <Root>/<sheet>/.

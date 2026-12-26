@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/NandavardhanRadhakrishnan/DerivationSheets/internal/flow"
+	"github.com/ndavrs/DerivationSheets/internal/flow"
 )
 
 // segment is the stretch of the PM's flow one team's own flow must cover.
